@@ -16,7 +16,7 @@ class Creature < Formula
   homepage "https://soulsin.dev"
   url "https://github.com/Souls-in-Development/creature/releases/download/v0.1.0/creature-0.1.0-macos-arm64.tar.gz"
   version "0.1.0"
-  sha256 "f7e36fb9a570c33f9719d4da573ce70c4afd97c0eab97b3f26a4cd70c722cd96"
+  sha256 "ae772418bfc7d90fbec43d04e8f4e5e005ea46f6f904849bcb773467642bbedf"
   license "AGPL-3.0-only"
 
   # MLX runs on Metal. There is no Intel path, and the binary is arm64-only, so
